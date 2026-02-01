@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Osman CV</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+      text-align: center;
+    }
+    .container {
+      padding: 40px 20px;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      background: #1f1f1f;
+      color: white;
+      border: 1px solid #444;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #333;
+    }
+    .cv {
+      margin-top: 30px;
+      background: #181818;
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 420px;
+      margin-left: auto;
+      margin-right: auto;
+      display: none;
+    }
+    img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #333;
+    }
+    h3 {
+      text-align: left;
+      margin-bottom: 5px;
+    }
+    section {
+      text-align: left;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>CV Seç</h1>
+    <button onclick="document.getElementById('cv').style.display='block'">
+      Osman
+    </button>
+
+    <div class="cv" id="cv">
+      <img src="osman.jpg" alt="Osman">
+      <h2>Osman</h2>
+      <p style="opacity:.7">Full Stack (Google Destekli)</p>
+
+      <section>
+        <h3>Hakkımda</h3>
+        <p>Ciddi görünürüm ama aslında her şeyi kurcalayarak öğrenirim.</p>
+      </section>
+
+      <section>
+        <h3>Yetenekler</h3>
+        <ul>
+          <li>HTML / CSS (bakınca hatırlıyorum)</li>
+          <li>JavaScript (korkutucu ama dost)</li>
+          <li>Google + sabır</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Eğitim</h3>
+        <p>YouTube Üniversitesi</p>
+      </section>
+
+      <section>
+        <h3>Tecrübe</h3>
+        <p>Başladım → sıkıldım → geri döndüm</p>
+      </section>
+
+      <section>
+        <h3>Referans</h3>
+        <p>Annem (çok güvenilir)</p>
+      </section>
+    </div>
+  </div>
+
+</body>
+</html>
